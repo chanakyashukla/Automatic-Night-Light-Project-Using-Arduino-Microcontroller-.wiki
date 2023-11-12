@@ -33,5 +33,3 @@ The Arduino code reads the analogue input from the LDR and activates the LED whe
 
 Copyright © 2023 Chanakya Shukla. All rights reserved.
 
-Feel free to modify and adapt the code for your specific needs!
-
